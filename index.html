@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Truck planner</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-dark">
+    <main class="container py-5">
+        <h1 class="display-4 text-info fw-bold">Ice Cream Fundae Truck Planner</h1>
+        <p class="text-light lead">Where should we park this week?</p>
+
+        <div class="card shadow-sm mb-4 bg-info">
+            <div class="card-body">
+                <div class="row align-items-end g-3">
+                    <div class="col-12 col-md-5">
+                        <label for="city" class="form-label">City</label>
+                        <select id="city" class="form-select">
+                            <option value="">Choose a city</option>
+                            <option value="latitude=31.14352&longitude=-93.261">Leesville</option>
+                            <option value="latitude=30.84631&longitude=-93.28905">DeRidder</option>
+                            <option value="latitude=31.20176&longitude=-29.91582">Alexandria</option>
+                        </select>
+
+                    </div>
+
+                    <div class="col-6 col-md-3">
+                        <label for="days" class="form-label">Days (1-16)</label>
+                        <input type="number" id="days" class="form-control" min="1" max="16" value="3">
+                    </div>
+
+                    <div class="col-6  col-md-4">
+                        <button id="forecast-btn" class="btn btn-outline-dark w-100 fw-bold">Get Forecast</button>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+        <p id="status" class="text-light fw-bold"></p>
+        <ul id="results" class="list-group shadow-sm"></ul>
+    </main>
+    
+    <script src="script.js"></script>
+</body>
+</html>
